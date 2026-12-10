@@ -1,0 +1,10 @@
+[
+  "test_loc_ca_si.py::test_bai_cua_ca_si_nam_xen_ke",
+  "test_loc_ca_si.py::test_bay_1_chuan_hoa_du_lieu_nhap",
+  "test_loc_ca_si.py::test_bay_2_nhieu_bai_lien_nhau_o_dau",
+  "test_loc_ca_si.py::test_bay_3_bai_o_cuoi_roi_them",
+  "test_loc_ca_si.py::test_bay_4_bo_het_danh_sach",
+  "test_loc_ca_si.py::test_bay_5_khong_co_bai_nao",
+  "test_loc_ca_si.py::test_dem_theo_ca_si",
+  "test_loc_ca_si.py::test_them_va_hien_thi"
+]
